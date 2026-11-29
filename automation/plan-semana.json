@@ -1,30 +1,29 @@
 {
- "semana": "2026-11-23",
- "herramienta": {
-  "url": "juegos/signo-lunar.html",
-  "nombre": "Signo lunar",
-  "slug": "signo-lunar-como-calcularlo",
-  "titulo": "Signo lunar: cómo calcularlo y qué dice de tus emociones",
-  "angulo": "Sección de turno: Carta Astral (siguiente_seccion=2, usadas vacío). Se evita 'calcular ascendente' porque ya existe blog/que-es-el-ascendente.html. Enfoque práctico: qué es el signo lunar (la Luna cambia de signo cada ~2,5 días), por qué hace falta fecha y hora de nacimiento, ejemplo calculado con la herramienta, signo lunar vs signo solar (mito vs realidad), limitaciones honestas y FAQ. Enlazar juegos/signo-lunar.html, juegos/carta-astral.html, blog/que-es-el-ascendente.html, glosario y calendario lunar. Usar datos-astro.js para ejemplos."
- },
+ "semana": "2026-11-30",
+ "herramienta": null,
  "viral": {
-  "tema": "Urano en oposición el 25 de noviembre de 2026 (en Tauro, cerca de las Pléyades; el planeta está en su punto más cercano y brillante del año): qué es una oposición, cómo buscarlo con prismáticos (la Luna casi llena dificulta verlo) y su significado simbólico (Urano = cambio, ruptura de rutinas, lo inesperado; Tauro = valores y estabilidad).",
-  "slug": "urano-en-oposicion-2026",
-  "titulo": "Urano en oposición 2026: qué es y qué simboliza en Tauro",
-  "notas": "Verificado en 3 fuentes que leyó un subagente (25-nov-2026): BBC Sky at Night (oposición 25 nov, magnitud +5,6, entre Pléyades e Híades, visible toda la noche), Farmers' Almanac (oposición 25 nov en Tauro; la Luna brillante dificulta verlo, sugiere una noche anterior sin Luna) y When the Curves Line Up. Superluna del 24 nov ya publicada: mencionar y enlazar blog/superluna-del-castor-2026.html. DESCARTADO: agrupación Júpiter-Marte-Regulus 'más cercana hasta 2062' (solo 1 fuente y fecha inconsistente 25/26 nov). Ocultación de M44 por la Luna 28 nov (solo 1 fuente): no afirmar. Presentar simbolismo como tradición astrológica. Confirmar con datos-astro.js si procede. Enlaces: juegos/transitos.html, juegos/planetas-retrogrados-hoy.html, zodiaco/tauro.html.",
+  "tema": "Numerología 2027: en las últimas semanas circulan previsiones sobre el año universal 11/2 (2+0+2+7=11, que se reduce a 2): qué significa según la tradición (intuición, vínculos, cooperación), por qué se habla de 2027 como año para bodas, cómo se diferencia del año personal y cómo calcular el propio, con límites honestos.",
+  "slug": "numerologia-2027-ano-universal-11",
+  "titulo": "Numerología 2027: qué significa el año universal 11/2",
+  "notas": "Publicar el miércoles 2-dic. Dos fuentes leídas el 29-nov: ¡HOLA! (31-oct, entrevista a una astróloga: 2027=11->2, pareja y unión, bodas, año personal) y Prensa Mercosur (4-nov, texto en portugués reproducido de portaledicase.com: 11->2, cooperación, alianzas, intuición). Presentar todo como creencia numerológica, no como hecho. Omitir los consejos de dinero y contratos de las fuentes. No usadas: MDZ (no se pudo leer) y De Tarot Estudio (bloquea el acceso automatizado). No repetir blog/numeros-maestros-11-22-33.html ni blog/horoscopo-2027-signos.html; enlazarlos. Herramienta destacada: juegos/ano-personal-2027.html (ejemplo calculado con su método: día + mes + año, reducido). Otros enlaces: juegos/calcular-numero-de-vida.html, blog/rituales-ano-nuevo-2027.html.",
   "fuentes": [
-   "https://www.skyatnightmagazine.com/advice/stargazing-november-2026",
-   "https://www.farmersalmanac.com/november-2026-night-sky-guide",
-   "https://whenthecurveslineup.com/2026/11/16/2026-november-25-rare-close-jupiter-mars-regulus-grouping-and-uranus-at-opposition/"
+   "https://www.hola.com/novias/20261031931608/2027-anyo-especial-casarse-astrologa-numerologia/",
+   "https://prensamercosur.org/2026/11/04/numerologia-de-2027-ano-sera-marcado-por-parcerias-e-decisoes-emocionais/"
   ],
-  "categoria": "cielo y astronomía"
+  "categoria": "numerología"
  },
  "viral_candidatos": {
-  "astronomía": "Urano en oposición 25 nov (3 fuentes) -> ELEGIDO. Agrupación Júpiter-Marte-Regulus: 1 sola fuente, descartada. Ocultación de Beehive por la Luna 28 nov: 1 fuente.",
-  "Luna": "Superluna del Castor 24 nov: YA PUBLICADO (superluna-del-castor-2026)",
-  "astrología": "Sol entra en Sagitario ~22 nov y Luna nueva en Sagitario en diciembre: contenido de calendario, sin tendencia concreta aún",
-  "numerología": "nada actual (11/11 ya publicado)",
-  "tarot": "Solo tendencias genéricas de TikTok; sin noticia concreta",
-  "otros (ángeles, sueños, cristales, chino, runas, I Ching, rituales)": "nada actual"
+  "numerología": "Año universal 11/2 de 2027, cobertura reciente en varios medios (2 fuentes leídas) -> ELEGIDO. Días 'número angelical' (11/27, 11/30): un solo medio.",
+  "rituales y fechas tradicionales": "Día de las Velitas 7-dic (colores de velas): cobertura anual, la mayoría de notas encontradas son de 2025. Reserva.",
+  "astronomía": "Venus muy brillante como lucero del alba (Sky at Night, Space.com; solo títulos revisados): categoría usada la semana anterior. Gemínidas 13-14 dic: dejar para la semana del 7-dic.",
+  "Luna": "Superluna Fría 23-24 dic: demasiado pronto.",
+  "horóscopo y astrología": "Pronósticos semanales y de diciembre genéricos; sin tendencia concreta.",
+  "tarot": "Carta del año 2027 (La Justicia): sobre todo calculadoras y blogs, sin noticia de la semana.",
+  "zodiaco chino": "nada actual (Cabra de Fuego 2027 ya publicado: horoscopo-chino-2027)",
+  "ángeles": "nada actual (horóscopos de ángeles rutinarios)",
+  "sueños": "nada actual",
+  "compatibilidad y amor": "nada actual (solo listas genéricas)",
+  "cristales, aura, quiromancia, runas, I Ching": "nada actual",
+  "portal 12/12": "Dejar para la semana del 7-dic."
  }
 }

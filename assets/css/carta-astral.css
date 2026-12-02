@@ -95,7 +95,7 @@ footer.legal-bar{ background:transparent !important; border-top:1px solid rgba(2
 @media (max-width:380px){ .ca-row{ grid-template-columns:1fr; gap:0; } }
 
 /* ---- Navegación entre herramientas de la sección ---- */
-.ca-sub{ display:flex; gap:8px; overflow-x:auto; padding:2px 2px 12px; margin:0 -16px 8px; padding-left:16px; padding-right:16px; scrollbar-width:none; }
+.ca-sub{ display:flex; flex-wrap:wrap; justify-content:center; gap:8px; padding:2px 0 12px; margin:0 0 8px; }
 .ca-sub::-webkit-scrollbar{ display:none; }
 .ca-sub a{ flex:none; font-size:0.85rem; color:#C9CCE6; text-decoration:none; border:1px solid rgba(199,162,75,0.3); border-radius:999px; padding:7px 13px; background:rgba(10,11,24,0.6); white-space:nowrap; }
 .ca-sub a.on{ color:#1a1406; background:linear-gradient(135deg,#E9D9A6,#C7A24B); border-color:transparent; font-weight:600; }

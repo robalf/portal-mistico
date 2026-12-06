@@ -1,29 +1,35 @@
 {
- "semana": "2026-11-30",
- "herramienta": null,
+ "semana": "2026-12-07",
+ "herramienta": {
+  "url": "juegos/runas.html",
+  "nombre": "Tirada de runas",
+  "slug": "runas-como-hacer-tirada-significado",
+  "titulo": "Runas: cómo hacer una tirada de 3 y leer el Futhark antiguo",
+  "notas": "Lunes 7-dic. Sección Oráculo de Respuestas (índice 1 de herramientas, runas). Ángulo: paso a paso de la tirada pasado-presente-futuro, cómo formular la pregunta, runas invertidas/sin invertir, ejemplo calculado con la herramienta, límites honestos (entretenimiento y tradición simbólica, no predicción). Enlazar juegos/runas.html, juegos/i-ching.html o tarot-si-o-no, glosario. No repetir temas existentes."
+ },
  "viral": {
-  "tema": "Numerología 2027: en las últimas semanas circulan previsiones sobre el año universal 11/2 (2+0+2+7=11, que se reduce a 2): qué significa según la tradición (intuición, vínculos, cooperación), por qué se habla de 2027 como año para bodas, cómo se diferencia del año personal y cómo calcular el propio, con límites honestos.",
-  "slug": "numerologia-2027-ano-universal-11",
-  "titulo": "Numerología 2027: qué significa el año universal 11/2",
-  "notas": "Publicar el miércoles 2-dic. Dos fuentes leídas el 29-nov: ¡HOLA! (31-oct, entrevista a una astróloga: 2027=11->2, pareja y unión, bodas, año personal) y Prensa Mercosur (4-nov, texto en portugués reproducido de portaledicase.com: 11->2, cooperación, alianzas, intuición). Presentar todo como creencia numerológica, no como hecho. Omitir los consejos de dinero y contratos de las fuentes. No usadas: MDZ (no se pudo leer) y De Tarot Estudio (bloquea el acceso automatizado). No repetir blog/numeros-maestros-11-22-33.html ni blog/horoscopo-2027-signos.html; enlazarlos. Herramienta destacada: juegos/ano-personal-2027.html (ejemplo calculado con su método: día + mes + año, reducido). Otros enlaces: juegos/calcular-numero-de-vida.html, blog/rituales-ano-nuevo-2027.html.",
+  "tema": "Gemínidas 2026: pico la noche del 13 al 14 de diciembre con Luna delgada, buena para verlas; significado simbólico (lluvia de estrellas de fin de año, deseos, cierre de ciclo) presentado como tradición.",
+  "slug": "geminidas-2026-lluvia-de-estrellas",
+  "titulo": "Gemínidas 2026: cuándo verlas y qué simbolizan",
+  "notas": "Publicar el miércoles 9-dic. Hechos astronómicos: verificar fechas y fase lunar con juegos/brujula-game/datos-astro.js y las fuentes. Parafrasear, no copiar. No repetir enfoque de leonidas-2026 ni tauridas. Enlazar herramienta Fase lunar de hoy (juegos/fase-lunar-hoy.html) y rituales/calendario lunar.",
   "fuentes": [
-   "https://www.hola.com/novias/20261031931608/2027-anyo-especial-casarse-astrologa-numerologia/",
-   "https://prensamercosur.org/2026/11/04/numerologia-de-2027-ano-sera-marcado-por-parcerias-e-decisoes-emocionais/"
+   "https://starwalk.space/en/news/geminid-meteor-shower",
+   "https://jspacenews.com/skywatch/geminid-meteor-shower-2026-peak-moon-ursids-quadrantids-explained/",
+   "https://www.eltiempo.com/vida/ciencia/lluvia-de-estrellas-geminidas-2026-cinco-lugares-cerca-de-bogota-y-en-colombia-para-verla-sin-telescopio-la-noche-del-13-al-14-de-diciembre-3606043"
   ],
-  "categoria": "numerología"
+  "categoria": "cielo y astronomía"
  },
  "viral_candidatos": {
-  "numerología": "Año universal 11/2 de 2027, cobertura reciente en varios medios (2 fuentes leídas) -> ELEGIDO. Días 'número angelical' (11/27, 11/30): un solo medio.",
-  "rituales y fechas tradicionales": "Día de las Velitas 7-dic (colores de velas): cobertura anual, la mayoría de notas encontradas son de 2025. Reserva.",
-  "astronomía": "Venus muy brillante como lucero del alba (Sky at Night, Space.com; solo títulos revisados): categoría usada la semana anterior. Gemínidas 13-14 dic: dejar para la semana del 7-dic.",
-  "Luna": "Superluna Fría 23-24 dic: demasiado pronto.",
-  "horóscopo y astrología": "Pronósticos semanales y de diciembre genéricos; sin tendencia concreta.",
-  "tarot": "Carta del año 2027 (La Justicia): sobre todo calculadoras y blogs, sin noticia de la semana.",
-  "zodiaco chino": "nada actual (Cabra de Fuego 2027 ya publicado: horoscopo-chino-2027)",
-  "ángeles": "nada actual (horóscopos de ángeles rutinarios)",
+  "astronomía": "Gemínidas 13-14 dic con Luna delgada: cobertura en múltiples medios (Star Walk, JSpaceNews, El Tiempo, Infobae, Debate/NASA) -> ELEGIDO. Categoría usada hace 2 semanas (23-nov), no la anterior.",
+  "rituales y fechas tradicionales": "Portal 12/12 (La Nación, El Tiempo, Ecoosfera; notas anuales). Reserva para la semana del 14-dic, aunque su fecha cae el sábado 12-dic.",
+  "Luna": "Superluna de diciembre (Infobae 3-dic) y Superluna Fría 23-24 dic: dejar para la semana del 21-dic.",
+  "numerología": "Día de números espejo 12/12 y año 2027: ya publicado numerologia-2027-ano-universal-11.",
+  "horóscopo y astrología": "Saturno directo y Júpiter retrógrado en diciembre (solo blogs); Mercurio retro sin tendencia concreta.",
+  "tarot": "Solo previsiones semanales genéricas; nada actual.",
+  "zodiaco chino": "nada actual (ya publicado horoscopo-chino-2027)",
+  "ángeles": "nada actual",
   "sueños": "nada actual",
-  "compatibilidad y amor": "nada actual (solo listas genéricas)",
-  "cristales, aura, quiromancia, runas, I Ching": "nada actual",
-  "portal 12/12": "Dejar para la semana del 7-dic."
+  "compatibilidad y amor": "nada actual",
+  "cristales, aura, quiromancia, runas, I Ching": "nada actual"
  }
 }

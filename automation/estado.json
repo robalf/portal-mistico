@@ -1,5 +1,5 @@
 {
- "siguiente_seccion": 3,
+ "siguiente_seccion": 4,
  "secciones": [
   {
    "seccion": "🔮 Tarot",
@@ -97,7 +97,9 @@
      "nombre": "Tránsitos de hoy"
     }
    ],
-   "usadas": []
+   "usadas": [
+    1
+   ]
   },
   {
    "seccion": "🔢 Numerología",
@@ -294,6 +296,12 @@
    "tipo": "viral",
    "slug": "numerologia-2027-ano-universal-11",
    "titulo": "Numerología 2027: qué significa el año universal 11/2"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "herramienta",
+   "slug": "runas-como-hacer-tirada-significado",
+   "titulo": "Runas: cómo hacer una tirada de 3 y leer el Futhark antiguo"
   }
  ],
  "viral_categorias": [

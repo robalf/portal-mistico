@@ -28,6 +28,16 @@ def cover(slug, title, category):
         pg.set_content(page_html.replace('width:1200px;height:675px','width:500px;height:500px').replace('padding:0 90px','padding:0 40px').replace('font-size:64px','font-size:34px').replace('font-size:26px','font-size:16px').replace('font-size:28px','font-size:18px'))
         pg.screenshot(path=str(ROOT/'assets/blog'/f'{slug}-thumb.jpg'), type='jpeg', quality=88); b.close()
 
+def limpiar_plantilla(page, body):
+    """Quita lo propio del artículo-plantilla (FAQ estructurada y enlaces a su versión en inglés) y genera la FAQ del cuerpo."""
+    faq = [{"@type": "Question", "name": html.unescape(re.sub(r'<[^>]+>', '', q)).strip(),
+            "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r'<[^>]+>', ' ', a)).strip()}}
+           for q, a in re.findall(r'<details>\s*<summary>(.*?)</summary>(.*?)</details>', body, re.S)]
+    ld = ('<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n') if faq else ''
+    page = re.sub(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "FAQPage".*?</script>\n?', lambda m: ld, page, count=1, flags=re.S)
+    page = re.sub(r'<link rel="alternate" hreflang="en"[^>]*>\n?', '', page)
+    return re.sub(r'<a class="pm-lt pm-lt-es".*?</a>', '', page, flags=re.S)
+
 def main(spec_path):
     s = json.load(open(spec_path, encoding='utf8'))
     slug = s['slug']; assert re.fullmatch(r'[a-z0-9-]{5,90}', slug), 'slug inválido'
@@ -60,6 +70,7 @@ def main(spec_path):
     page = page.replace('2026-09-20', s['date'])
     q = urllib.parse.quote
     page = page.replace(q(OLD['title'], safe=''), q(s['title'], safe=''))
+    page = limpiar_plantilla(page, s['body_html'])
     out.write_text(page, encoding='utf8')
     # índice del blog
     card = f'''<a href="{slug}.html" class="post-card" data-theme="{s['theme']}">

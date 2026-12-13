@@ -1,33 +1,26 @@
 {
- "semana": "2026-12-07",
- "herramienta": {
-  "url": "juegos/runas.html",
-  "nombre": "Tirada de runas",
-  "slug": "runas-como-hacer-tirada-significado",
-  "titulo": "Runas: cómo hacer una tirada de 3 y leer el Futhark antiguo",
-  "notas": "Lunes 7-dic. Sección Oráculo de Respuestas (índice 1 de herramientas, runas). Ángulo: paso a paso de la tirada pasado-presente-futuro, cómo formular la pregunta, runas invertidas/sin invertir, ejemplo calculado con la herramienta, límites honestos (entretenimiento y tradición simbólica, no predicción). Enlazar juegos/runas.html, juegos/i-ching.html o tarot-si-o-no, glosario. No repetir temas existentes."
- },
+ "semana": "2026-12-14",
+ "herramienta": null,
  "viral": {
-  "tema": "Gemínidas 2026: pico la noche del 13 al 14 de diciembre con Luna delgada, buena para verlas; significado simbólico (lluvia de estrellas de fin de año, deseos, cierre de ciclo) presentado como tradición.",
-  "slug": "geminidas-2026-lluvia-de-estrellas",
-  "titulo": "Gemínidas 2026: cuándo verlas y qué simbolizan",
-  "notas": "Publicar el miércoles 9-dic. Hechos astronómicos: verificar fechas y fase lunar con juegos/brujula-game/datos-astro.js y las fuentes. Parafrasear, no copiar. No repetir enfoque de leonidas-2026 ni tauridas. Enlazar herramienta Fase lunar de hoy (juegos/fase-lunar-hoy.html) y rituales/calendario lunar.",
+  "tema": "Solsticio de diciembre 2026: lunes 21 de diciembre a las 20:50 UTC. Comienza el invierno en el hemisferio norte y el verano en el sur. Significado simbólico (cierre de ciclo, retorno de la luz) y un ritual sencillo, presentado como tradición.",
+  "slug": "solsticio-de-diciembre-2026-ritual",
+  "titulo": "Solsticio de diciembre 2026: hora, significado y un ritual sencillo",
+  "notas": "Publicar el miércoles 16-dic. Sin artículo de herramienta esta semana (runas fue el 7-dic; toca el 21-dic). Explicar ambos hemisferios y dar hora local de España y Latinoamérica calculada desde 20:50 UTC. La Luna estará casi llena (llena el 24-dic 01:28 UTC). Las dos fuentes confirman la hora, pero no tratan Yule: si se habla de tradiciones concretas, verificarlas al escribir. Star Walk cita Santa Lucía, Dongzhi y la noche de Yalda. No repetir el enfoque de rituales-ano-nuevo-2027. Enlazar juegos/ritual-del-dia.html y juegos/fase-lunar-hoy.html.",
   "fuentes": [
-   "https://starwalk.space/en/news/geminid-meteor-shower",
-   "https://jspacenews.com/skywatch/geminid-meteor-shower-2026-peak-moon-ursids-quadrantids-explained/",
-   "https://www.eltiempo.com/vida/ciencia/lluvia-de-estrellas-geminidas-2026-cinco-lugares-cerca-de-bogota-y-en-colombia-para-verla-sin-telescopio-la-noche-del-13-al-14-de-diciembre-3606043"
+   "https://starwalk.space/es/news/winter-solstice-shortest-day-of-the-year",
+   "https://www.infobae.com/america/ciencia-america/2026/12/02/calendario-astronomico-de-diciembre-2026-cuando-ver-las-geminidas-la-superluna-y-el-solsticio/"
   ],
-  "categoria": "cielo y astronomía"
+  "categoria": "rituales y fechas tradicionales"
  },
  "viral_candidatos": {
-  "astronomía": "Gemínidas 13-14 dic con Luna delgada: cobertura en múltiples medios (Star Walk, JSpaceNews, El Tiempo, Infobae, Debate/NASA) -> ELEGIDO. Categoría usada hace 2 semanas (23-nov), no la anterior.",
-  "rituales y fechas tradicionales": "Portal 12/12 (La Nación, El Tiempo, Ecoosfera; notas anuales). Reserva para la semana del 14-dic, aunque su fecha cae el sábado 12-dic.",
-  "Luna": "Superluna de diciembre (Infobae 3-dic) y Superluna Fría 23-24 dic: dejar para la semana del 21-dic.",
-  "numerología": "Día de números espejo 12/12 y año 2027: ya publicado numerologia-2027-ano-universal-11.",
-  "horóscopo y astrología": "Saturno directo y Júpiter retrógrado en diciembre (solo blogs); Mercurio retro sin tendencia concreta.",
-  "tarot": "Solo previsiones semanales genéricas; nada actual.",
-  "zodiaco chino": "nada actual (ya publicado horoscopo-chino-2027)",
-  "ángeles": "nada actual",
+  "rituales y fechas tradicionales": "Solsticio 21-dic (hora confirmada en Star Walk e Infobae) -> ELEGIDO; área no usada en las últimas 3 semanas. Las 12 uvas bajo la mesa siguen como tendencia de TikTok: reserva para el 30-dic (revisar solape con rituales-ano-nuevo-2027).",
+  "Luna": "Superluna Fría del 24-dic (01:28 UTC): reserva para el miércoles 23-dic.",
+  "astronomía": "Gemínidas ya publicadas; solsticio y superluna son lo siguiente.",
+  "horóscopo y astrología": "Júpiter retrógrado desde el 13-dic y Saturno/Neptuno directos (sobre todo blogs de astrología).",
+  "tarot": "Solo previsiones por signo y notas genéricas; nada actual.",
+  "numerología": "Contenido de 2027 ya cubierto en numerologia-2027-ano-universal-11.",
+  "zodiaco chino": "Cabra de Fuego 2027 (ya publicado horoscopo-chino-2027).",
+  "ángeles y mensajes angelicales": "nada actual",
   "sueños": "nada actual",
   "compatibilidad y amor": "nada actual",
   "cristales, aura, quiromancia, runas, I Ching": "nada actual"

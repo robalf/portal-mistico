@@ -1048,5 +1048,47 @@
     "palabras": 2267,
     "tipo": "blog",
     "iframe": false
+  },
+  {
+    "es": "blog/horoscopo-2027-libra.html",
+    "titulo_es": "Horóscopo Libra 2027: amor y relaciones",
+    "palabras": 1868,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/horoscopo-2027-escorpio.html",
+    "titulo_es": "Horóscopo Escorpio 2027: carrera y cambios",
+    "palabras": 1767,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/horoscopo-2027-sagitario.html",
+    "titulo_es": "Horóscopo Sagitario 2027: viajes y carrera",
+    "palabras": 1586,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/horoscopo-2027-capricornio.html",
+    "titulo_es": "Horóscopo Capricornio 2027: dinero y hogar",
+    "palabras": 1539,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/horoscopo-2027-acuario.html",
+    "titulo_es": "Horóscopo Acuario 2027: cambios y pareja",
+    "palabras": 1533,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/horoscopo-2027-piscis.html",
+    "titulo_es": "Horóscopo Piscis 2027: amor y pareja",
+    "palabras": 1430,
+    "tipo": "blog",
+    "iframe": false
   }
 ]

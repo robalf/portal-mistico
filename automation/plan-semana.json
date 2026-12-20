@@ -1,25 +1,33 @@
 {
- "semana": "2026-12-14",
- "herramienta": null,
+ "semana": "2026-12-21",
+ "herramienta": {
+  "url": "juegos/ano-personal-2027.html",
+  "nombre": "Año personal 2027",
+  "slug": "ano-personal-2027-como-calcularlo",
+  "titulo": "Año personal 2027: cómo calcularlo y qué tema marca tu año",
+  "seccion_indice": 4,
+  "herramienta_indice": 2,
+  "notas": "Lunes 21-dic toca herramienta (última 7-dic, 14 días). Sección Numerología (siguiente_seccion=4), herramienta índice 2. estado.json NO modificado: se actualiza al publicar. Diferenciar de numerologia-2027-ano-universal-11 (año universal) y numerologia-fecha-nacimiento: aquí el cálculo personal con ejemplos calculados. Enlazar ../juegos/ano-personal-2027.html, ../blog/numerologia-2027-ano-universal-11.html y ../blog/numerologia-fecha-nacimiento.html."
+ },
  "viral": {
-  "tema": "Solsticio de diciembre 2026: lunes 21 de diciembre a las 20:50 UTC. Comienza el invierno en el hemisferio norte y el verano en el sur. Significado simbólico (cierre de ciclo, retorno de la luz) y un ritual sencillo, presentado como tradición.",
-  "slug": "solsticio-de-diciembre-2026-ritual",
-  "titulo": "Solsticio de diciembre 2026: hora, significado y un ritual sencillo",
-  "notas": "Publicar el miércoles 16-dic. Sin artículo de herramienta esta semana (runas fue el 7-dic; toca el 21-dic). Explicar ambos hemisferios y dar hora local de España y Latinoamérica calculada desde 20:50 UTC. La Luna estará casi llena (llena el 24-dic 01:28 UTC). Las dos fuentes confirman la hora, pero no tratan Yule: si se habla de tradiciones concretas, verificarlas al escribir. Star Walk cita Santa Lucía, Dongzhi y la noche de Yalda. No repetir el enfoque de rituales-ano-nuevo-2027. Enlazar juegos/ritual-del-dia.html y juegos/fase-lunar-hoy.html.",
+  "tema": "Superluna Fría de Nochebuena: luna llena 24-dic-2026 a las 01:28 UTC (23-dic 20:28 EST), coincide con el perigeo (~08:30 UTC según Sky at Night); la superluna más cercana de 2026. Significado simbólico (cierre de ciclo, luz en la noche larga) presentado como tradición.",
+  "slug": "superluna-fria-diciembre-2026",
+  "titulo": "Superluna Fría 2026: la luna de Nochebuena y su significado",
   "fuentes": [
-   "https://starwalk.space/es/news/winter-solstice-shortest-day-of-the-year",
-   "https://www.infobae.com/america/ciencia-america/2026/12/02/calendario-astronomico-de-diciembre-2026-cuando-ver-las-geminidas-la-superluna-y-el-solsticio/"
+   "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026",
+   "https://space.com/stargazing/december-full-moon-2026-when-where-and-how-to-see-the-cold-moon"
   ],
-  "categoria": "rituales y fechas tradicionales"
+  "categoria": "Luna",
+  "notas": "Publicar miércoles 23-dic. Hora local: calcular desde 01:28 UTC del 24-dic (p. ej. España 02:28, México centro 19:28 del 23-dic). Cifra de distancia (356.740 km) solo la da Space.com y no aclara si es en la llena o en el perigeo: no usarla o atribuirla. Origen del nombre: solo 'según el Old Farmer's Almanac'/frío del hemisferio norte; otros nombres: Luna antes de Yule, Luna del Roble, Luna de la Larga Noche. No repetir enfoque de superluna-del-castor-2026 ni calendario-lunar-diciembre-2026. Enlazar juegos/fase-lunar-hoy.html y juegos/calendario-lunar.html."
  },
  "viral_candidatos": {
-  "rituales y fechas tradicionales": "Solsticio 21-dic (hora confirmada en Star Walk e Infobae) -> ELEGIDO; área no usada en las últimas 3 semanas. Las 12 uvas bajo la mesa siguen como tendencia de TikTok: reserva para el 30-dic (revisar solape con rituales-ano-nuevo-2027).",
-  "Luna": "Superluna Fría del 24-dic (01:28 UTC): reserva para el miércoles 23-dic.",
-  "astronomía": "Gemínidas ya publicadas; solsticio y superluna son lo siguiente.",
-  "horóscopo y astrología": "Júpiter retrógrado desde el 13-dic y Saturno/Neptuno directos (sobre todo blogs de astrología).",
-  "tarot": "Solo previsiones por signo y notas genéricas; nada actual.",
-  "numerología": "Contenido de 2027 ya cubierto en numerologia-2027-ano-universal-11.",
-  "zodiaco chino": "Cabra de Fuego 2027 (ya publicado horoscopo-chino-2027).",
+  "Luna": "Superluna Fría 24-dic (01:28 UTC), la más cercana de 2026; mucha cobertura (Sky at Night, Space.com, Que.es, Crónica, Infobae...) -> ELEGIDO, el más viral; área no usada en 3 semanas.",
+  "rituales y fechas tradicionales": "Solsticio ya publicado el 16-dic. Reserva: 12 uvas / rituales de Año Nuevo para el 30-dic (cuidar solape con rituales-ano-nuevo-2027).",
+  "astronomía": "Cuadrántidas (pico ~3-4 enero 2027): reserva para el 30-dic o enero, verificar fechas.",
+  "horóscopo y astrología": "Júpiter retrógrado en Leo (ya publicado) y previsiones 2027 (ya cubiertas).",
+  "tarot": "nada actual verificable",
+  "numerología": "2027 año universal 11 ya publicado; año personal 2027 va como herramienta del lunes.",
+  "zodiaco chino": "Cabra de Fuego 2027 ya publicado.",
   "ángeles y mensajes angelicales": "nada actual",
   "sueños": "nada actual",
   "compatibilidad y amor": "nada actual",

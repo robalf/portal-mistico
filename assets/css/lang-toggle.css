@@ -20,3 +20,21 @@ a.pm-lt>span{position:relative;z-index:2;display:block;flex:0 0 27px;width:27px;
 }
 @media (max-width:360px){.pm-nav-in:has(.pm-lt) .pm-brand{font-size:14.5px}}
 @media (max-width:340px){.pm-nav-in:has(.pm-lt) .pm-brand{font-size:0}.pm-nav-in:has(.pm-lt) .pm-brand img{width:32px;height:32px}}
+
+/* Móvil: evita que el selector de idioma tape la marca */
+@media (max-width:480px){
+  .pm-nav-in:has(.pm-lt){gap:5px;padding-left:10px;padding-right:10px}
+  .pm-nav-in:has(.pm-lt) .pm-brand{font-size:clamp(12px,4.1vw,17px);gap:5px;flex:0 1 auto;min-width:0;white-space:normal;line-height:1.1}
+  .pm-nav-in:has(.pm-lt) .pm-brand img{width:26px;height:26px;flex:none}
+  .pm-nav-in:has(.pm-lt) #pm-back-btn{width:32px;height:32px;margin-right:0;flex:none}
+  .pm-nav-in:has(.pm-lt) #pm-music-btn{width:32px;height:32px;flex:none}
+  .pm-nav-in:has(.pm-lt) .pm-burger{width:34px;flex:none;padding-left:0;padding-right:0}
+}
+@media (max-width:340px){
+  .pm-nav-in:has(.pm-lt){gap:4px;padding-left:8px;padding-right:8px}
+  .pm-nav-in:has(.pm-lt) .pm-brand{font-size:12px;gap:4px}
+  .pm-nav-in:has(.pm-lt) .pm-brand img{width:22px;height:22px}
+  .pm-nav-in:has(.pm-lt) #pm-back-btn,
+  .pm-nav-in:has(.pm-lt) #pm-music-btn{width:28px;height:28px}
+  .pm-nav-in:has(.pm-lt) .pm-burger{width:30px}
+}

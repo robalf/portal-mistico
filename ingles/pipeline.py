@@ -220,7 +220,7 @@ def lang_toggle(cur,href,fixed=False):
     tgt='en' if cur=='es' else 'es'
     lab='Switch to English' if cur=='es' else 'Cambiar a español'
     return '<a class="pm-lt pm-lt-%s%s" href="%s" hreflang="%s" lang="%s" aria-label="%s" title="%s" onclick="event.stopPropagation()"><span>ES</span><span>EN</span><i aria-hidden="true"></i></a>'%(cur,' pm-lt-fixed' if fixed else '',href,tgt,tgt,lab,lab)
-TOGGLE_HEAD='<link rel="stylesheet" href="/assets/css/lang-toggle.css?v=5"><script src="/assets/js/lang-toggle.js?v=1" defer></script>'
+TOGGLE_HEAD='<link rel="stylesheet" href="/assets/css/lang-toggle.css?v=6"><script src="/assets/js/lang-toggle.js?v=1" defer></script>'
 def write_en(es_path,out):
     if es_path=='index.html':
         for sl_ in json.load(open(os.path.join(os.path.dirname(__file__),'blog_en_cards.json'))): out=out.replace('/assets/blog/opt/%s-960.webp'%sl_,'/assets/blog/opt/%s-en-960.webp'%sl_)

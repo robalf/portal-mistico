@@ -1,0 +1,4 @@
+# Conserva los enlaces internos en su URL canónica (.html o carpeta con index.html).
+# Evita que Netlify quite la extensión y que cada clic pase por una redirección 301.
+[build.processing.html]
+  pretty_urls = false

@@ -401,7 +401,7 @@ window.PM_ANGELES = [
     function deal() {
       var deck = shuffle(CARDS).slice(0, 7);
       out.hidden = true; out.innerHTML = '';
-      spread.innerHTML = deck.map(function (c, i) { return '<button type="button" class="sn-card" data-i="' + i + '" aria-label="Choose card ' + (i + 1) + '" style="--r:' + ((i - 3) * 6) + 'deg"><img src="tarot-game/assets/celestial-tarot-back.webp" alt="" width="120" height="191"></button>'; }).join('');
+      spread.innerHTML = deck.map(function (c, i) { return '<button type="button" class="sn-card" data-i="' + i + '" aria-label="Choose card ' + (i + 1) + '" style="--r:' + ((i - 3) * 6) + 'deg"><img src="/juegos/tarot-game/assets/celestial-tarot-back.webp" alt="" width="120" height="191"></button>'; }).join('');
       spread.classList.remove('sn-done');
       spread.querySelectorAll('.sn-card').forEach(function (b) {
         b.addEventListener('click', function () {
@@ -409,7 +409,7 @@ window.PM_ANGELES = [
           spread.classList.add('sn-done'); b.classList.add('sn-picked');
           var c = deck[+b.getAttribute('data-i')], rev = rnd(10) < 3, key = rev ? (window.PM_SN_REV || {})[c[2]] || c[2] : c[2], A = ANS[key];
           var qtxt = q.value.trim(), dom = null; (window.PM_SN_DOMINIOS || []).concat(window.PM_SN_DOMINIOS_X || []).forEach(function (d) { if (!dom && d.re.test(qtxt)) dom = d; });
-          var img = new Image(); img.src = 'tarot-game/assets/' + c[1] + '.webp';
+          var img = new Image(); img.src = '/juegos/tarot-game/assets/' + c[1] + '.webp';
           setTimeout(function () {
             out.innerHTML = '<div class="sn-res">' + (q.value.trim() ? '<p class="sn-q">“' + esc(q.value.trim()) + '”</p>' : '') +
               '<img class="sn-face" src="' + img.src + '" alt="' + esc(c[0]) + (rev ? ' (reversed)' : '') + '" width="220" height="351"' + (rev ? ' style="transform:rotate(180deg)"' : '') + '>' +

@@ -733,8 +733,8 @@
       if(document.getElementById('pm-lang-hint')) return;
       var a=document.querySelector('a.pm-lt-es'); var href=a?a.getAttribute('href'):'/en/';
       var d=document.createElement('div'); d.id='pm-lang-hint';
-      d.style.cssText='position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:99999;max-width:calc(100% - 24px);display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:999px;background:#14162b;border:1px solid rgba(199,162,75,.6);color:#EEF0FA;font:500 14px/1.3 "Work Sans",Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.45)';
-      d.innerHTML='<span>This site is also available in English.</span><a href="'+href+'" style="color:#1a1406;background:linear-gradient(135deg,#E9D9A6,#C7A24B);padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap">Read in English</a><button type="button" aria-label="Close" style="background:none;border:0;color:#C9CCE6;font-size:18px;cursor:pointer;padding:0 2px">&times;</button>';
+      d.style.cssText='position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:99999;width:max-content;max-width:calc(100% - 24px);box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;align-items:center;padding:10px 14px;border-radius:20px;background:#14162b;border:1px solid rgba(199,162,75,.6);color:#EEF0FA;font:500 14px/1.3 "Work Sans",Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.45)';
+      d.innerHTML='<span style="flex:0 1 auto;min-width:0">This site is also available in English.</span><a href="'+href+'" style="color:#1a1406;background:linear-gradient(135deg,#E9D9A6,#C7A24B);padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:600;white-space:nowrap">Read in English</a><button type="button" aria-label="Close" style="background:none;border:0;color:#C9CCE6;font-size:18px;cursor:pointer;padding:0 2px">&times;</button>';
       d.querySelector('button').onclick=function(){try{localStorage.setItem('pm-lang-hint','1')}catch(e){} d.remove()};
       d.querySelector('a').onclick=function(){try{localStorage.setItem('pm-lang-hint','1')}catch(e){}};
       document.body.appendChild(d);

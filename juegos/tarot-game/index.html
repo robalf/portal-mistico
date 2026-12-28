@@ -270,7 +270,12 @@
       .spark { position:absolute; z-index:60; pointer-events:none; color:#ffe39a; animation:sparkOut .9s ease-out forwards; text-shadow:0 0 10px #fff0a8; }
       @keyframes sparkOut { from{opacity:1;transform:translate(0,0) scale(.5)} to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.4)} }
     </style>
-  <style id="pm-noaudio-btn">#mute,#sound,#sound-toggle,#sound-button,.icon-btn.sound,#boton-musica{display:none!important}</style></head>
+  <style id="pm-noaudio-btn">#mute,#sound,#sound-toggle,#sound-button,.icon-btn.sound,#boton-musica{display:none!important}</style><style id="pm-badge-mobile-css">
+@media (max-width:699px) and (orientation:portrait){
+  #stage .presentation-badge{top:36px;left:40px;padding:12px 24px;font-size:32px;line-height:1.2;letter-spacing:4px;white-space:nowrap;z-index:5}
+}
+</style>
+</head>
   <body>
     <div id="game-container"></div>
     <script type="module" src="./main.js?v=t5"></script>

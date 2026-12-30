@@ -994,6 +994,41 @@
     "iframe": false
   },
   {
+    "es": "blog/numero-angelical-666.html",
+    "titulo_es": "Número angelical 666: significado y mensaje",
+    "palabras": 1236,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/numero-angelical-777.html",
+    "titulo_es": "Número angelical 777: significado y mensaje",
+    "palabras": 1267,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/numero-angelical-888.html",
+    "titulo_es": "Número angelical 888: significado y mensaje",
+    "palabras": 1290,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/numero-angelical-999.html",
+    "titulo_es": "Número angelical 999: significado y mensaje",
+    "palabras": 1271,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/numero-angelical-000.html",
+    "titulo_es": "Número angelical 000: significado y mensaje",
+    "palabras": 1280,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
     "es": "blog/horoscopo-2027-aries.html",
     "titulo_es": "Horóscopo Aries 2027: amor y trabajo",
     "palabras": 1941,
@@ -1242,6 +1277,27 @@
     "es": "blog/urano-en-oposicion-2026.html",
     "titulo_es": "Urano en oposición 2026: cómo verlo y qué simboliza",
     "palabras": 1210,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/color-de-la-suerte-2027-segun-tu-signo.html",
+    "titulo_es": "Color de la suerte 2027 según tu signo",
+    "palabras": 2378,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/calendario-lunar-enero-2027.html",
+    "titulo_es": "Calendario lunar de enero 2027: fases y rituales",
+    "palabras": 2018,
+    "tipo": "blog",
+    "iframe": false
+  },
+  {
+    "es": "blog/arcano-del-ano-2027-carta-tarot.html",
+    "titulo_es": "Arcano del año 2027: tu carta del tarot según tu cumpleaños",
+    "palabras": 1496,
     "tipo": "blog",
     "iframe": false
   }

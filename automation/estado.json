@@ -328,6 +328,12 @@
    "tipo": "viral",
    "slug": "superluna-fria-diciembre-2026",
    "titulo": "Superluna Fría 2026: la luna de Nochebuena y su significado"
+  },
+  {
+   "fecha": "2026-12-30",
+   "tipo": "viral",
+   "slug": "arcano-del-ano-2027-carta-tarot",
+   "titulo": "Arcano del año 2027: tu carta del tarot según tu cumpleaños"
   }
  ],
  "viral_categorias": [
@@ -358,6 +364,10 @@
   {
    "semana": "2026-12-21",
    "categoria": "Luna"
+  },
+  {
+   "semana": "2026-12-28",
+   "categoria": "tarot"
   }
  ]
 }
